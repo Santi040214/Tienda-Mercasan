@@ -1,0 +1,152 @@
+[
+    {
+        "id":1,
+        "titulo": "Manzana",
+        "imagen": "../img/manzana.avif",
+        "precio": 20.000,
+        "categoria": {
+            "nombre": "Frutas y verduras",
+            "id": "frutasyverduras"
+        }
+    },
+    {
+        "id":2,
+        "titulo": "Banano",
+        "imagen": "../img/banano.webp",
+        "precio": 10.000,
+        "categoria": {
+            "nombre": "Frutas y verduras",
+            "id": "frutasyverduras"
+        }
+    },
+    {
+        "id":3,
+        "titulo": "Tomate",
+        "imagen": "../img/tomate.jpg",
+        "precio": 3.000,
+        "categoria": {
+            "nombre": "Frutas y verduras",
+            "id": "frutasyverduras"
+        }
+    },
+    {
+        "id":4,
+        "titulo": "Lechuga",
+        "imagen": "../img/lechuga.jpg",
+        "precio": 40.000,
+        "categoria": {
+            "nombre": "Frutas y verduras",
+            "id": "frutasyverduras"
+        }
+    },
+    {
+        "id":5,
+        "titulo": "Zanahoria",
+        "imagen": "../img/zanahoria.jpeg",
+        "precio": 6.000,
+        "categoria": {
+            "nombre": "Frutas y verduras",
+            "id": "frutasyverduras"
+        }
+    },
+    {
+        "id":6,
+        "titulo": "Pan Blanco",
+        "imagen": "../img/panblanco.webp",
+        "precio": 100.000,
+        "categoria": {
+            "nombre": "Panaderia",
+            "id": "panaderia"
+        }
+    },
+    {
+        "id":7,
+        "titulo": "Pan Caracol",
+        "imagen": "../img/pancaracol.webp",
+        "precio": 1.000,
+        "categoria": {
+            "nombre": "Panaderia",
+            "id": "panaderia"
+        }
+    },
+    {
+        "id":8,
+        "titulo": "Pan Integral",
+        "imagen": "../img/panintegral.jpg",
+        "precio": 60.000,
+        "categoria": {
+            "nombre": "Panaderia",
+            "id": "panaderia"
+        }
+    },
+    {
+        "id":9,
+        "titulo": "Baguette",
+        "imagen": "../img/baguette.jpeg",
+        "precio": 7.000,
+        "categoria": {
+            "nombre": "Panaderia",
+            "id": "panaderia"
+        }
+    },
+    {
+        "id":10,
+        "titulo": "Pan Hamburguesa",
+        "imagen": "../img/panhamburguesa.jpeg",
+        "precio": 30.000,
+        "categoria": {
+            "nombre": "Panaderia",
+            "id": "panaderia"
+        }
+    },
+    {
+        "id":11,
+        "titulo": "Coca Cola",
+        "imagen": "../img/cocacola.jpg",
+        "precio": 10.000,
+        "categoria": {
+            "nombre": "Botellas",
+            "id": "botellas"
+        }
+    },
+    {
+        "id":12,
+        "titulo": "Agua Cristal",
+        "imagen": "../img/aguacristal.jpeg",
+        "precio": 40.000,
+        "categoria": {
+            "nombre": "Botellas",
+            "id": "botellas"
+        }
+    },
+    {
+        "id":13,
+        "titulo": "Sprite",
+        "imagen": "../img/sprite.webp",
+        "precio": 30.000,
+        "categoria": {
+            "nombre": "Botellas",
+            "id": "botellas"
+        }
+    },
+    {
+        "id":14,
+        "titulo": "Agua Cristal con Gas",
+        "imagen": "../img/aguacristalcongas.webp",
+        "precio": 70.000,
+        "categoria": {
+            "nombre": "Botellas",
+            "id": "botellas"
+        }
+    },
+    {
+        "id":15,
+        "titulo": "Pepsi",
+        "imagen": "../img/pepsi.jpg",
+        "precio": 45.000,
+        "categoria": {
+            "nombre": "Botellas",
+            "id": "botellas"
+        }
+    }
+]
